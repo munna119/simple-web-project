@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A simple responsive web project.">
+  <title>SimpleWeb</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#home">SimpleWeb</a>
+    <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav>
+      <a href="#home">Home</a><a href="#features">Features</a>
+      <a href="#about">About</a><a class="small-button" href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <span class="tag">HTML · CSS · JAVASCRIPT</span>
+        <h1>Build something simple and beautiful.</h1>
+        <p>A clean, fast, and responsive starter website—easy to understand and ready to customize.</p>
+        <div class="actions">
+          <a class="button primary" href="#features">Explore features</a>
+          <a class="button secondary" href="https://github.com/munna119/simple-web-project" target="_blank" rel="noopener">View GitHub</a>
+        </div>
+      </div>
+      <div class="code-card" aria-hidden="true">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <pre><code>&lt;h1&gt;Hello, web!&lt;/h1&gt;
+&lt;p&gt;Build something great.&lt;/p&gt;</code></pre>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <span class="tag">FEATURES</span><h2>Everything you need to start</h2>
+      <div class="grid">
+        <article><b>⚡</b><h3>Fast</h3><p>No frameworks or heavy dependencies.</p></article>
+        <article><b>📱</b><h3>Responsive</h3><p>Works smoothly across every screen size.</p></article>
+        <article><b>✏️</b><h3>Easy to edit</h3><p>Clear structure and readable code.</p></article>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div><span class="tag">ABOUT</span><h2>Small codebase. Solid foundation.</h2></div>
+      <p>Ideal for learning, a personal landing page, or the beginning of a larger website. Change the content and colors to make it yours.</p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <span class="tag">GET STARTED</span><h2>Ready to build your idea?</h2>
+      <p>Clone the repository and start customizing.</p>
+      <button class="button primary" id="copy">Copy clone command</button>
+      <div id="status" role="status"></div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> SimpleWeb · HTML, CSS & JavaScript</footer>
+  <script src="script.js"></script>
+</body>
+</html>
