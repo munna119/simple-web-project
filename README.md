@@ -1,14 +1,23 @@
-# Simple Web Project
+# EduSpark — Educational Website
 
-A clean, responsive starter website made with HTML, CSS, and JavaScript.
+A responsive multi-page educational website built with HTML, CSS, and JavaScript.
+
+## Pages
+
+- Home — hero, statistics, benefits, popular courses, testimonial and CTA
+- About — mission, values and community
+- Courses — responsive catalog with category filtering
+- Gallery — filterable image gallery with lightbox preview
+- Contact — accessible contact form with client-side validation
 
 ## Features
 
-- Modern responsive design
+- Persistent light/dark mode
 - Mobile navigation
-- Accessible semantic HTML
-- No frameworks or dependencies
-- Copyable Git clone command
+- Scroll-reveal animations
+- Responsive layout
+- Semantic, accessible HTML
+- No framework or build tools required
 
 ## Run locally
 
@@ -17,14 +26,6 @@ git clone https://github.com/munna119/simple-web-project.git
 cd simple-web-project
 ```
 
-Open `index.html` in a browser, or use a local server such as VS Code Live Server.
+Open `index.html` in your browser or use VS Code Live Server.
 
-## Files
-
-- `index.html` — page structure and content
-- `style.css` — layout and responsive styling
-- `script.js` — navigation and interactions
-
-## Customize
-
-Change the text in `index.html`, the color variables at the top of `style.css`, and interactions in `script.js`.
+> The contact form is a front-end demonstration. Connect it to a form service or backend to deliver messages.
